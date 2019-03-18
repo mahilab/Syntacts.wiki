@@ -1,0 +1,4 @@
+This page is designed to help step new users through the setup of an audio card with a digital soundboard. We used the MOTU [UltraLite-mk4 ](http://motu.com/products/proaudio/ultralite-mk4) because we can take advantage of the 64 computer I/O channels and the 10 analog out ports to run 10 different channels of tactors. This system is designed to operate sound equipment, so the interface uses "large console style mixing" which can be confusing for anybody unfamiliar with it. Thus, this information should be sufficient to configure the soundboard to operate with TFX. 
+
+## Software
+You will need the software compatible with your hardware. The software needed for MOTU devices is called MOTU Pro Audio and is available [here .](http://motu.com/proaudio/index.html) 
