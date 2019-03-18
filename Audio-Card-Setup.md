@@ -30,3 +30,13 @@ Inside the red box, start under controls. The only option you need is "Aux Sends
 
 [[images/mixing_2.png|height = 500px]
 
+At the top you are able to name each channel based on what you will assign it to. We use "AI" for analog inputs and "AO" for analog outputs. This can be done at any time. 
+
+Next look in the red box and click any blue double dots you see on the channels until they are all single. This un-pairs channels so that you can assign each channel individually. You may ignore the dots in the Monitor and Main Mix channels as these are used for speakers, but we have no need for them.
+
+In the yellow box in the image is the button to attach each button to data. On the input channels, you will want to attach the far left channel to "Computer 1", next to "Computer 2", and so on for the number to tactor channels. These are what we name AI1-6. For the output channels you will need to attach the first one to "Analog 1" and so on. These we name "AO1"-"AO6". 
+
+Now use the "Aux Sends" that are displayed to match the input channels to the output channels. We send AI1 to AO1 and so on until AI8 = AO8. Set the gain here to 0 dB, which means the system will send the signal from AI1 and not amplify or attenuate it when it sends it to AO1. We use 0 dB as the default gain through the rest of the tutorial. 
+
+Continuing down the board you will see "S" and "M". "S" is for solo, which is another feature specific for sound use. For this purpose, simply ensure that the buttons are gray. The "M" button mutes the selected channel. Click all of these buttons (aside from Monitor and Main Mix) until they are all also gray. These buttons can be useful when assembling your hardware as it is good practice to mute channels when plugging or unplugging the cables to protect hardware from voltage spikes. 
+
