@@ -10,3 +10,5 @@ In order for your computer to find the hardware, first plug it in to power and U
 Once the computer has recognized the device, you can now start configuring it to do what you need. The "soundboard" is located onboard the hardware, so once you set it up it will remain the same between uses and computers, and you will also need to access it through a web browser. You can either press the "Open Pro Audio Control" button in MOTU Discovery or type "localhost:1280" into your browser search bar. 
 
 These instructions assume this is the first time you have configured this piece of hardware. If you have changed settings before, it is highly recommended that you scroll to the bottom of the home page and preform a factory reset. 
+
+[[images/PAC_home.png|height = 500px]]
