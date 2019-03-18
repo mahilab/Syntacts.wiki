@@ -9,6 +9,24 @@ In order for your computer to find the hardware, first plug it in to power and U
 ## Pro Audio Control
 Once the computer has recognized the device, you can now start configuring it to do what you need. The "soundboard" is located onboard the hardware, so once you set it up it will remain the same between uses and computers, and you will also need to access it through a web browser. You can either press the "Open Pro Audio Control" button in MOTU Discovery or type "localhost:1280" into your browser search bar. 
 
-These instructions assume this is the first time you have configured this piece of hardware. If you have changed settings before, it is highly recommended that you scroll to the bottom of the home page and preform a factory reset. 
+These instructions assume this is the first time you have configured this piece of hardware. If you have changed settings before, it is highly recommended that you scroll to the bottom of the device page and preform a factory reset. This is what you will see when you open Pro Audio properly for the first time. 
+[[images/quick_setup.png|height = 500px]]
+
+You can change these now or later. When you are happy, click OK.
+Now you will see the device page as shown below. 
 
 [[images/PAC_home.png|height = 500px]]
+
+Begin inside the red square and set:
+1. Sample Rate = 44100
+2. Host Buffer Size = 256 samples
+3. Host Safety Offset = 256 samples
+
+Now proceed to the "Mixing" page found on the left sidebar. It will initially look like:
+
+[[images/mixing_init.png|height = 500px]
+
+Inside the red box, start under controls. The only option you need is "Aux Sends". Under Mixer Inputs, you will need to have "From Computer 1-2" and "Analog 1" thru "Analog 6" selected. If you need more channels it is possible to use other input channels and attach them to other computer channels and this will be explained later. Under Mixer Outputs, select "Aux 1-2", "Aux 3-4", "Aux 5-6", and "Aux 7-8". This gives you 8 output channels as well, again you can do more on this device if needed. Now your screen should look like:
+
+[[images/mixing_2.png|height = 500px]
+
