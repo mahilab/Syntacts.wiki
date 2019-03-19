@@ -24,11 +24,11 @@ Begin inside the red square and set:
 
 Now proceed to the "Mixing" page found on the left sidebar. It will initially look like:
 
-[[images/mixing_init.png|height = 500px]
+[[images/mixing_init.png|height = 500px]]
 
 Inside the red box, start under controls. The only option you need is "Aux Sends". Under Mixer Inputs, you will need to have "From Computer 1-2" and "Analog 1" thru "Analog 6" selected. If you need more channels it is possible to use other input channels and attach them to other computer channels and this will be explained later. Under Mixer Outputs, select "Aux 1-2", "Aux 3-4", "Aux 5-6", and "Aux 7-8". This gives you 8 output channels as well, again you can do more on this device if needed. Now your screen should look like:
 
-[[images/mixing_2.png|height = 500px]
+[[images/mixing_2.png|height = 500px]]
 
 At the top you are able to name each channel based on what you will assign it to. We use "AI" for analog inputs and "AO" for analog outputs. This can be done at any time. 
 
