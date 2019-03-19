@@ -1,3 +1,3 @@
 Welcome to the TactorFX wiki!
 
-[[Pic|images/gui.png]]
+[Setting Up Your Audio Card](Audio-Card-Setup.md)
