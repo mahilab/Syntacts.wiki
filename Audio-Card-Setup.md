@@ -4,7 +4,7 @@ This page is designed to help step new users through the setup of an audio card 
 You will need the software compatible with your hardware. The software needed for MOTU devices is called MOTU Pro Audio and is available [here .](http://motu.com/proaudio/index.html) Download and install the software before plugging in your hardware.
 
 ## MOTU Discovery
-In order for your computer to find the hardware, first plug it in to power and USB. Turn on the device by holding the "Main Vol" button on the front of the console. It will take a few minutes to boot and then for the computer to recognize the device. Open MOTU Discovery on your computer and wait for the device to appear. This is how you can verify the computer has recognized the hardware properly. 
+In order for your computer to find the hardware, first plug it in to power and USB. Turn on the device by depressing the "Main Vol" button on the front of the console. It will take a few minutes to boot and then for the computer to recognize the device. Open MOTU Discovery on your computer and wait for the device to appear. This is how you can verify the computer has recognized the hardware properly. 
 
 ## Pro Audio Control
 Once the computer has recognized the device, you can now start configuring it to do what you need. The "soundboard" is located onboard the hardware, so once you set it up it will remain the same between uses and computers, and you will also need to access it through a web browser. You can either press the "Open Pro Audio Control" button in MOTU Discovery or type "localhost:1280" into your browser search bar. 
@@ -40,3 +40,4 @@ Now use the "Aux Sends" that are displayed to match the input channels to the ou
 
 Continuing down the board you will see "S" and "M". "S" is for solo, which is another feature specific for sound use. For this purpose, simply ensure that the buttons are gray. The "M" button mutes the selected channel. Click all of these buttons (aside from Monitor and Main Mix) until they are all also gray. These buttons can be useful when assembling your hardware as it is good practice to mute channels when plugging or unplugging the cables to protect hardware from voltage spikes. 
 
+Finally, set the sliders on the board initially to 0 dB. Remember that sound systems operate on decibels, so 0 dB indicates no amplification or attenuation. When the slider is at the bottom, the gain is negative infinity so it is infinitely attenuated. Because this system can operate many different vibrotactile actuators, 
