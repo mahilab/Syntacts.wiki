@@ -42,5 +42,5 @@ Continuing down the board you will see "S" and "M". "S" is for solo, which is an
 
 Finally, set the sliders on the board initially to 0 dB. Remember that sound systems operate on decibels, so 0 dB indicates no amplification or attenuation. When the slider is at the bottom, the gain is negative infinity so it is infinitely attenuated. Because this system can operate many different vibrotactile actuators, you will want to adjust one set of gains so they are attenuated to the level where you can operate the actuator in code with amplitude between 0-1. The attenuation level is driven by the hardware limits of voltage and current to prevent overdriving your driver. This can easily be done later by coming back to the soundboard. We recommend collecting data for each type of actuator you use so that you do not need to do this gain process every time you wish to operate that type of actuator. 
 
-A final soundboard for 8 separate driver channels is shown below. 
+A final soundboard for 8 separate driver channels is shown below. Click [here](https://github.com/mahilab/TactorFX/wiki) to return to the home page of our TactorFX wiki
 [[images/mixing_final.png|height = 500px]]
