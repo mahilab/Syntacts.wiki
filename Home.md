@@ -5,6 +5,6 @@ Syntacts is meant to be a full framework to implement vibration into projects. T
 ### The Software 
 
 ### Hardware
-[Overview] 
+The hardware you'll need can generally be broken into three different parts: digital audio device, Syntacts amplifier, and vibration motors. Click on the following links to learn more about each part of the hardware necessary to implement Syntacts.
 [Digital Audio Devices]
 [The Syntacts Amplifier]
