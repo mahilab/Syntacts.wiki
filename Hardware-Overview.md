@@ -1,1 +1,0 @@
-The hardware you'll need can generally be broken into three different parts: digital audio device, Syntacts amplifier, and vibration motors. 
