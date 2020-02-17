@@ -10,7 +10,7 @@ We have used two different devices to control eight channels. In order to get 8 
 
 ### 10 Channels
 
-To gain a couple more channels, we moved from standard devices to a professional audio device, the [MOTU UltraLite mk4](https://motu.com/products/proaudio/ultralite-mk4). Note that this device has more more capability than necessary for driving vibration motors, because analog outputs are the only channels that can be used. 
+To gain a couple more channels, we moved from standard devices to a professional audio device, the [MOTU UltraLite mk4](https://motu.com/products/proaudio/ultralite-mk4). Note that this device has more more capability than necessary for driving vibration motors, because analog outputs are the only channels that can be used. This and the below devices can be difficult to setup at first, so we included basic instructions to assist with [setup](https://github.com/mahilab/Syntacts/wiki/Professional-Audio-Device-Setup).
 
 ### 24+ Channels
 
