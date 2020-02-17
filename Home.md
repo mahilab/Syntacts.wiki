@@ -7,6 +7,7 @@ Syntacts is meant to be a full framework to implement vibration into projects. T
 Syntacts can be used in a variety of ways, from simply using the GUI to design cues to full implementation in C++, C#, or Python. The following links should help you get started with the software!
 
 [Quick Start](https://github.com/mahilab/Syntacts/wiki/Quick-Start)
+
 [Building Syntacts from C++ Source Code](https://github.com/mahilab/Syntacts/wiki/Building-Syntacts-from-C---Source-Code)
 
 ## Hardware
