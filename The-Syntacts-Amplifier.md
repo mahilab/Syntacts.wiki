@@ -1,5 +1,0 @@
-Audio signals are output from the devices at low power and expected to be amplifies as close to a speaker as possible. For this reason, we created the Syntacts Amplifier to amplify the signals to the proper voltage range and power for vibration motors. The amplifier uses a Class AB differential-ended linear amplifier, the TI TPA6211A1. The board is designed with standard connectors that help ease the implementation.
-
-We designed a custom PCB that has eight channels of amplifiers because it is a standard number of channels for a number of the [digital audio devices](https://github.com/mahilab/Syntacts/wiki/Digital-Audio-Devices) we have used. There are two versions of the amplifier with standard inputs (DSUB-25 and 3.5mm headphone jacks) to accommodate standard cables and keeping costs low. 
-
-The files to print the PCB as well as their datasheets are included in the Syntacts repository. 
